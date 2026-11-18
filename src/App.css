@@ -23,7 +23,7 @@
     --xl-padding: 16px 24px;
     --base-padding: 8px 12px;
 
-    --xxl-padding: 120px 120px 60px 120px;
+    --xxl-padding: 120px 120px 120px 60px;
 
 }
 
@@ -36,6 +36,18 @@
             #ffffff 90%
         );
         box-shadow: inset 0px 1px 20px 1px #ffffff;
+    }
+    
+    .radialDecorationLogo {
+        background: radial-gradient( circle at bottom,
+         #0d5a19 45%, 
+         #7cea1b 100%, 
+         #ffffff 45% 
+        );
+    }
+
+    .radialDecorationBanner {
+        background: radial-gradient( circle at bottom, #0d5a19 62%, #7cea1b 100%, #ffffff 4% );
     }
 
     .radialDashboardBg {
