@@ -27,11 +27,15 @@ const Form =  () => {
         });
     }
 
-    return <form className="flex flex-col uppercase text-green-700 text-xs 2xl:gap-[10px] gap-[5px]">
-        <label htmlFor="email">email</label>
-        <input className="bg-white border border-black 2xl:p-[16px] p-[6px] gap-[5px] rounded-[8px]" type="email" id="email" placeholder="emilys" pattern=".+@exemple\.com" value={email} onChange={(e) => setEmail(e.target.value)} required/>
-        <label htmlFor="password">password</label>
-        <input className="bg-white border border-black 2xl:p-[16px] p-[6px] gap-[5px] rounded-[8px]" type="password" id="password" value={password} placeholder="emilyspass" onChange={(e) => setPassword(e.target.value)}/>     
+    return <form className="flex flex-col uppercase text-green-700 text-xs 2xl:gap-[10px] gap-2">
+        <div className="gap-[4px] flex flex-col">
+            <label htmlFor="email">email</label>
+            <input className="bg-white border border-(--color-green-700) p-[10px] 2xl:p-[16px] gap-[4px] rounded-[8px]" type="email" id="email" placeholder="emilys" pattern=".+@exemple\.com" value={email} onChange={(e) => setEmail(e.target.value)} required/>
+        </div>
+        <div className="gap-[4px] flex flex-col">
+            <label htmlFor="password">password</label>
+            <input className="bg-white border border-(--color-green-700) 2xl:p-[16px] p-[10px] gap-[4px] rounded-[8px]" type="password" id="password" value={password} placeholder="emilyspass" onChange={(e) => setPassword(e.target.value)}/>     
+        </div>
         <Button label="login" onClick={e => handleSubmit(e)}/>
     </form>
 }

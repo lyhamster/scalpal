@@ -23,7 +23,7 @@ const NavBarPage = ({data} : Props) => {
         }
     }
 
-    return <div className="flex flex-col justify-between py-[22px] px-[17px] rounded-[20px] border-[0.4px] colorMixGreen border-white w-[15%] h-[100%] relative g-[10px]">
+    return <div className="hidden lg:flex lg:flex-col lg:justify-between lg:py-[22px] lg:px-[17px] lg:rounded-[20px] lg:border-[0.4px] colorMixGreen lg:border-white lg:w-[15%] lg:h-[100%] lg:relative lg:g-2">
             <div className="flex flex-col gap-[20px]">
                 <img src={WhiteLogo} alt="logo_in_white" className="relative" width="35.34px" height="37.3px"/>
                 <div className="flex flex-col z-1 gap-[4px]">
@@ -32,7 +32,7 @@ const NavBarPage = ({data} : Props) => {
                     <NavLink to="/mail" className="font-bold" onClick={handleClick.mailbox} style={className ==="mailbox" ? {color: "#7CEA1B"} : {color: "white"}}>MailBox</NavLink>
                 </div>
             </div>
-        {data && <NavUserAccount user={data} />}
+        {data && <NavUserAccount user={data} />} 
         </div>
 }
 

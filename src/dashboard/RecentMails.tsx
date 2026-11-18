@@ -11,7 +11,7 @@ const RecentMails = () => {
     const {patients, patientsPostContents} = useSomeContext();
     const splicedPosts = patientsPostContents?.posts.toSpliced(3, 2);
     
-    return <div className="rounded-[20px] 2xl:p-3 p-2 xl:text-xs flex flex-col colorMixGreen text-lime-accent font-bold h-[100%] 2xl:gap-2 gap-1">
+    return <div className="flex flex-col rounded-[20px] p-2 colorMixGreen text-lime-accent font-bold lg:h-[100%] xl:text-xs 2xl:p-3 2xl:gap-2 gap-1">
         <p className="relative z-1">Recent mails</p>
         <hr />
         {splicedPosts?.map((mail) => {
